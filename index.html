@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intention vs Intent — Blog (EN / HI / MR)</title>
+  <meta name="description" content="A 1000-word professional blog on Intention vs Intent with a modern UI, draggable 3-way language switcher (English, Hindi, Marathi). Author: Vivek Pandey." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .track { width: 280px; height: 56px; border-radius: 999px; background: linear-gradient(90deg,#111827,#1f2937); position: relative; padding: 6px; }
+    .segment { position: absolute; top: 6px; bottom: 6px; width: calc(100% / 3); display: flex; align-items: center; justify-content: center; color: #c7c7c7; font-weight:600; pointer-events: none; }
+    .knob { position: absolute; top: 6px; bottom: 6px; width: calc(100% / 3 - 4px); border-radius: 999px; background: linear-gradient(180deg,#f43f5e,#b91c1c); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; cursor:grab; box-shadow: 0 6px 18px rgba(0,0,0,0.4); transition: left .18s cubic-bezier(.2,.9,.3,1); }
+    .knob:active { cursor:grabbing; }
+    @media (max-width:640px){ .track{width:220px;height:52px} }
+    .prose p { margin-bottom: 1.25em; }
+
+    /* Banner image */
+    .banner-img {
+      width: 950px;
+      height: 400px;
+      object-fit: cover;
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+    }
+
+    /* Section/article images */
+    .section-img {
+      width: 600px;
+      height: 400px;
+      object-fit: cover;
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+    }
+
+    /* Responsive: shrink for smaller screens */
+    @media (max-width: 1024px) {
+      .banner-img {
+        width: 100%;
+        height: auto;
+        max-height: 400px;
+      }
+      .section-img {
+        width: 100%;
+        height: auto;
+        max-height: 400px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-r from-red-50 to-pink-50 text-gray-900">
+  <div class="max-w-5xl mx-auto p-6">
+    <header class="mb-10 text-center">
+      <!-- Banner Image -->
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Blog Banner" class="banner-img rounded-2xl shadow-lg mb-6">
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-2">Intention vs Intent:- A Professional Insight</h1>
+      <p class="text-base text-gray-700 max-w-2xl mx-auto">A reflective exploration of how intention and intent shape choices, work, and relationships. Available in English, Hindi, and Marathi. <strong><BR><BR>Author: Shashank Joshi</strong></p>
+    </header>
+
+    <!-- Language switcher -->
+    <div class="flex justify-center mb-12">
+      <div id="langTrack" class="track select-none">
+        <div class="segment" style="left:6px;">EN</div>
+        <div class="segment" style="left:calc(33.333% + 6px);">HI</div>
+        <div class="segment" style="left:calc(66.666% + 6px);">MR</div>
+        <div id="knob" class="knob" style="left:6px;">EN</div>
+      </div>
+    </div>
+
+    <!-- Articles: English, Hindi, Marathi -->
+    <main class="space-y-12">
+      <!-- English (≈350 words) -->
+      <article id="art-en" class="prose lg:prose-lg mx-auto">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Path image" class="section-img rounded-xl shadow mb-6">
+        <h2>Intention and Intent:- What They Truly Mean</h2>
+        <p>Intention and intent are often used interchangeably, but their roles in our lives are distinct and complementary. Intention is the inner compass  the quiet, reflective desire that informs our choices. Intent is the commitment that moves that desire into action. One maps the destination; the other fuels the journey.</p>
+
+        <p>Every meaningful project, relationship, or habit begins with intention. You decide to be kinder, work smarter, or create something beautiful. That seed-level choice shapes priorities, clarifies values, and invites focus. But intention on its own is fragile. Left unattended, it drifts into wishful thinking. Intent is the daily practice and the discipline that sustains the intention. It shows up in how time is allocated, how decisions are made under pressure, and how setbacks are handled.</p>
+
+        <p>Consider a professional goal: the intention may be to become a reliable leader. Intent is the process consistent learning, feedback loops, deliberate delegation, and empathy in action. Without intent, intention becomes merely aspirational; without intention, intent can be directionless or self-serving. Together they create aligned momentum.</p>
+
+        <p>In relationships, the distinction is equally important. Intending to be present for a loved one is meaningful, but intent translates into presence: listening without distraction, honoring commitments, and choosing kind acts even when tired. The trust that grows from such consistent intent ultimately reinforces genuine intention.</p>
+
+        <p>On the practical level, convert intention into intent by clarifying small, measurable steps. Set a two-week experiment, identify one habit to change, and define an observable action. Track progress and adjust. This converts inner clarity into outward evidence, making success both more likely and more visible.</p>
+
+        <p>Finally, treat setbacks as data, not disproof. Intent requires resilience: the ability to return to the established actions, to refine the approach, and to persist with humility. When intention and intent align, choices become less random and more meaningful. That alignment is the quiet architecture of a life lived with purpose.</p>
+      </article>
+
+      <!-- Hindi (≈330 words) -->
+      <article id="art-hi" class="prose lg:prose-lg mx-auto hidden">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80" alt="Growth image" class="section-img rounded-xl shadow mb-6">
+        <h2>नियत और इरादा:- असली फ़र्क और महत्व</h2>
+        <p>नियत और इरादा अक्सर एक ही बात समझे जाते हैं, पर इनके बीच सूक्ष्म परंतु निर्णायक फर्क होता है। नीयत वह आंतरिक इच्छा है जो हमारे निर्णयों की दिशा तय करती है एक शांत, स्पष्ट सोच; वहीं इरादा वह सक्रिय संकल्प है जो नीयत को कार्य में बदलता है। नीयत दिशा बताती है, और इरादा गति देता है।</p>
+
+        <p>हम हर दिन कुछ न कुछ करने की नीयत लेकर उठते हैं अच्छा काम करने, रिश्तों को संभालने, या किसी लक्ष्य की दिशा में बढ़ने की। पर नीयत को मुदित करने के लिए इरादा चाहिए: नियमित अभ्यास, प्रतिबद्धता, और चुनौतियों के बावजूद लौट कर प्रयास करने की क्षमता। बिना इरादे के नीयत मात्र इच्छा या अस्थायी प्रेरणा बन कर रह जाती है।</p>
+
+        <p>कामकाजी जीवन में इसे स्पष्ट रूप से देखा जा सकता है। उदहारण के लिए, आप निर्णय ले सकते हैं कि आप अपने कार्य में सुधार लाना चाहते हैं यह नीयत है। पर हर दिन छोटे अभ्यास (जैसे समय प्रबंधन, सीखने के छोटे लक्ष्य, और फीडबैक लेना) इरादे की ही अभिव्यक्ति हैं। यही लगातार कार्य ही दीर्घकालिक परिणाम देता है।</p>
+
+        <p>रिश्तों में नीयत यह हो सकती है कि मैं अपने साथी का साथ दूँगा; पर इरादा दिखाई देता है उस समय में जो हम देते हैं, उन छोटे वादों का पालन और उन क्षणों में जब हम सुनते और समझते हैं। विश्वास वही बनता है जो बार-बार किए गए छोटे इरादों से बनता है।</p>
+
+        <p>नित्य अभ्यास के रूप में नीयत को इरादे में बदलने के लिए छोटे लक्ष्य तय करें साप्ताहिक कदम, मापन योग्य क्रियाएँ और एक छोटा परीक्षण काल। प्रगति नापें, संशोधित करें और फिर से प्रयास करें। असफलता को सीख मानें और लौट आयें। यही तरीका नीयत को वास्तविकता में बदलता है।</p>
+
+        <p>अंततः, जब नीयत और इरादा साथ होते हैं, तब हमारे कार्य अर्थपूर्ण और स्थायी बनते हैं। यह जोड़ी ही जीवन को दिशा और स्थिरता देती है।</p>
+      </article>
+
+      <!-- Marathi (≈320 words) -->
+      <article id="art-mr" class="prose lg:prose-lg mx-auto hidden">
+        <img src="https://images.unsplash.com/photo-1505533542167-8c89838bb19e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzN8fGNhbG18ZW58MHx8MHx8fDA%3Dauto=format&fit=crop&w=900&q=80" alt="Calm image" class="section-img rounded-xl shadow mb-6">
+        <h2>नियत आणि इरादा:- खरे अर्थ आणि उपयोग</h2>
+        <p>नियत आणि इरादा एकमेकांशी जुळतात पण वेगळे काम करतात. नियत म्हणजे आतून उठलेली शांत इच्छा जीवनाची दिशा ठरवणारा विचार. इरादा म्हणजे ती इच्छा कृतीत आणण्याची ठरलेली क्षमता आणि सातत्य. नियत दिशा दाखवते; इरादा ती दिशा चालवतो.</p>
+
+        <p>आपण अनेकदा "मी हे करणार आहे" हा विचार करतो तो नियत आहे. पण प्रत्यक्षात रोजच्या कृतीत बदल करणे म्हणजे इरादा. उदा., तुम्हाला तुमचे आरोग्य सुधारायचे असेल तर नियत म्हणजे ती इच्छा; इरादा म्हणजे दररोज चालणे, आहारात छोटे बदल करणे आणि विशिष्ट वेळेवर झोप घेणे. इथेच फरक ठरतो: नियत हळूवार पाहिजे पण इरादा अचूक आणि सतत असावा.</p>
+
+        <p>कामाच्या संदर्भातही हे महत्त्वाचे आहे. एखादा व्यावसायिक उद्देश ठेवणे (नियत) हा सुरुवातीचा टप्पा आहे; नंतर त्यासाठी ठरलेली क्रिया योजना, दैनिक कामं आणि तत्काळ सुधारणा (इरादा) आवश्यक असते. इरादा नसल्यास नियत फक्त कल्पना म्हणून राहतो, आणि इरादा असेल पण नियत नसेल तर दिशा हरवते.</p>
+
+        <p>नात्यांमध्येही याचे महत्त्व समान आहे. "मी काळजी घेईन" हा विचार म्हणजे नियत; वेळ देणे, ऐकणे आणि वचन पाळणे हे इराद्यामुळेच होते. चिरकालीन नाती त्या छोट्या, सातत्यपूर्ण क्रियांमुळे घट्ट होतात.</p>
+
+        <p>नियत इराद्यात कशी बदलावी? छोटे, मोजता येणारे पाऊल ठेवा, आठवड्याचे छोटे प्रयोग करा आणि परिणाम नोंदवा. अपयश येऊ शकते; त्यातून शिकून परत सुरू करा. हाच मार्ग नियतला वास्तवात बदलतो.</p>
+
+        <p>एकत्रितपणे, नियत आणि इरादा जर समन्वित राहिले तर जीवन अधिक अर्थपूर्ण आणि नियंत्रित बनते. तेच आपल्या निर्णयांना स्थिरता आणि दिशा देणारे आधार आहेत.</p>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 text-center text-sm text-gray-700 border-t pt-6">
+      <p>© 2025 All rights reserved by Vivek Pandey</p>
+    </footer>
+  </div>
+
+  <!-- Language Switcher Script -->
+  <script>
+    (function(){
+      const track = document.getElementById('langTrack');
+      const knob = document.getElementById('knob');
+      const enArt = document.getElementById('art-en');
+      const hiArt = document.getElementById('art-hi');
+      const mrArt = document.getElementById('art-mr');
+
+      const segments = 3;
+      const padding = 6;
+
+      function showLang(idx){
+        enArt.classList.toggle('hidden', idx !== 0);
+        hiArt.classList.toggle('hidden', idx !== 1);
+        mrArt.classList.toggle('hidden', idx !== 2);
+        const w = track.clientWidth - padding*2;
+        const segWidth = w / segments;
+        const left = padding + segWidth*idx + 2;
+        knob.style.left = left + 'px';
+        knob.textContent = idx===0? 'EN' : (idx===1? 'HI' : 'MR');
+        localStorage.setItem('preferredLangIndex', idx);
+      }
+
+      const saved = parseInt(localStorage.getItem('preferredLangIndex'));
+      const startIndex = (Number.isInteger(saved) && saved>=0 && saved<3) ? saved : 0;
+      window.addEventListener('load', () => { showLang(startIndex); });
+
+      let active = false, startX = 0, knobStart = 0;
+      knob.addEventListener('mousedown', (e)=>{ active=true; startX = e.clientX; knobStart = parseFloat(getComputedStyle(knob).left); knob.style.transition='none'; });
+      window.addEventListener('mousemove', (e)=>{
+        if(!active) return;
+        const dx = e.clientX - startX;
+        let newLeft = knobStart + dx;
+        const min = padding; const max = track.clientWidth - knob.clientWidth - padding;
+        newLeft = Math.max(min, Math.min(max, newLeft));
+        knob.style.left = newLeft + 'px';
+      });
+      window.addEventListener('mouseup', ()=>{
+        if(!active) return; active=false; knob.style.transition='left .18s cubic-bezier(.2,.9,.3,1)';
+        const center = parseFloat(getComputedStyle(knob).left) + knob.clientWidth/2 - padding;
+        const segWidth = (track.clientWidth - padding*2)/segments;
+        let idx = Math.floor(center / segWidth);
+        if(idx<0) idx=0; if(idx>2) idx=2;
+        showLang(idx);
+      });
+
+      knob.addEventListener('touchstart', (e)=>{ active=true; startX = e.touches[0].clientX; knobStart = parseFloat(getComputedStyle(knob).left); knob.style.transition='none'; });
+      window.addEventListener('touchmove', (e)=>{
+        if(!active) return; const dx = e.touches[0].clientX - startX; let newLeft = knobStart + dx; const min = padding; const max = track.clientWidth - knob.clientWidth - padding; newLeft = Math.max(min, Math.min(max, newLeft)); knob.style.left = newLeft + 'px';
+      }, {passive:false});
+      window.addEventListener('touchend', ()=>{ if(!active) return; active=false; knob.style.transition='left .18s cubic-bezier(.2,.9,.3,1)'; const center = parseFloat(getComputedStyle(knob).left) + knob.clientWidth/2 - padding; const segWidth = (track.clientWidth - padding*2)/segments; let idx = Math.floor(center / segWidth); if(idx<0) idx=0; if(idx>2) idx=2; showLang(idx); });
+
+      track.addEventListener('click', (e)=>{
+        const rect = track.getBoundingClientRect();
+        const x = e.clientX - rect.left - padding;
+        const segWidth = (track.clientWidth - padding*2)/segments;
+        let idx = Math.floor(x / segWidth);
+        if(idx<0) idx=0; if(idx>2) idx=2;
+        showLang(idx);
+      });
+
+      window.addEventListener('resize', ()=>{ const idx = parseInt(localStorage.getItem('preferredLangIndex')) || 0; showLang(idx); });
+    })();
+  </script>
+</body>
+</html>
